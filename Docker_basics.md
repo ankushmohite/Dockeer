@@ -39,3 +39,34 @@ docker stats ID
 **Command:**
 
 docker rename ID newname
+
+
+
+FROM: We can specify base image in from statemant.
+
+RUN: Executes commands while building the Docker image.
+
+COPY: Copies files from the local machine into the Docker image.
+
+ADD: It is similar to COPY but incase of extract local .tar files and
+download files from URL.
+
+EXPORT: To specify port no.
+
+WORKDIR: To setup working directory inside docker container.
+
+CMD: CMD command can overwrite by passing the parameter by docker run
+CLI command. If we put Hello Docker in CMD, but I want to replace it
+with Hello World, instead of changing the CMD instruction inside the
+Dockerfile, we can pass the new command using docker run. CMD is
+replaced by the new command.
+
+ENTRYPOINT: ENTRYPOINT same as that of CMD but can not overwride by
+ENTRYPOINT. ENTRYPOINT remains the main command, and Docker is passed as
+an additional argument.
+
+FROM ubuntu ENTRYPOINT ("echo", "Hello")
+
+docker run entrypoint-demo Docker
+
+output. Hello Docker.
