@@ -70,3 +70,18 @@ FROM ubuntu ENTRYPOINT ("echo", "Hello")
 docker run entrypoint-demo Docker
 
 output. Hello Docker.
+
+
+## Docker Network: 
+multiple container running on Ec2 instance. They are
+isolate from each other. So docker network nething but the communication
+channer between multiple container.
+
+## Types of Docker Network:
+
+Bridge: It is a default bridge network. Container can communicate using
+internal IP adress. Host: Container uses the host machine's network
+directly. None: Container has no network connectivity. Overlay: If you
+want to require communication between two docker host. Macvlan: Assigns
+a separate MAC address and network identity to a container. docker
+network create network name docker network ls docker network inspect.
